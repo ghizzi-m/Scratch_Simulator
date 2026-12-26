@@ -998,7 +998,7 @@ const CONTACTS=[
 function openAbout(){const b=modal(`<div class="about"><div class="ab-top"><div class="ab-av" aria-hidden="true">غ</div><small>تصميم</small><h2>غزي بن مساعد الغزي</h2><p>محاكي سكراتش العربي</p></div><div class="ab-body">
  <div class="icons">${CONTACTS.map(([n,c,h,d])=>`<a class="ci ${c}" href="${h}" target="_blank" rel="noopener" aria-label="${n}" title="${n}"><i><svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg></i><span>${n}</span></a>`).join("")}</div>
  <p class="trial">هذه النسخة تعليمية تجريبية، سيتم تحديثها مستقبلًا.</p>
- <p class="credit">كائنات وخلفيات سكراتش من إعداد فريق سكراتش (CC BY-SA 2.0). قط سكراتش وGobo وPico وNano وGiga وTera علامات تجارية لهم، وهذا المحاكي ليس من إنتاجهم.</p>
+ <p class="credit">كائنات وخلفيات سكراتش من إعداد فريق سكراتش (CC BY-SA 2.0). قط سكراتش وGobo وPico وNano وGiga وTera علامات تجارية لهم.</p>
  <button class="go ab-guide">📖 شرح المحاكي</button><button class="ab-close">إغلاق</button></div></div>`);
  $("dlg").classList.add("aboutDlg");$("dlg").addEventListener("close",()=>$("dlg").classList.remove("aboutDlg"),{once:true});
  b.querySelector(".ab-close").onclick=()=>$("dlg").close();b.querySelector(".ab-guide").onclick=openGuide}
