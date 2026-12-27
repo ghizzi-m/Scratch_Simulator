@@ -1095,7 +1095,7 @@ const CONTACTS=[
 function openAbout(){const b=modal(`<div class="about"><div class="ab-top"><div class="ab-av" aria-hidden="true">غ</div><small>تصميم</small><h2>غزي بن مساعد الغزي</h2><p>محاكي سكراتش العربي</p></div><div class="ab-body">
  <div class="icons">${CONTACTS.map(([n,c,h,d])=>`<a class="ci ${c}" href="${h}" target="_blank" rel="noopener" aria-label="${n}" title="${n}"><i><svg viewBox="0 0 24 24" aria-hidden="true">${d}</svg></i><span>${n}</span></a>`).join("")}</div>
  <p class="trial">هذه النسخة تعليمية تجريبية، سيتم تحديثها مستقبلًا.</p>
- <p class="credit">كائنات وخلفيات سكراتش من إعداد فريق سكراتش (CC BY-SA 2.0). قط سكراتش وGobo وPico وNano وGiga وTera علامات تجارية لهم، وهذا المحاكي ليس من إنتاجهم.</p>
+ <p class="credit">كائنات وخلفيات سكراتش من إعداد فريق سكراتش (CC BY-SA 2.0). قط سكراتش وGobo وPico وNano وGiga وTera علامات تجارية لهم.</p>
  <button class="go ab-guide">📖 شرح المحاكي</button><button class="ab-close">إغلاق</button></div></div>`);
  $("dlg").classList.add("aboutDlg");$("dlg").addEventListener("close",()=>$("dlg").classList.remove("aboutDlg"),{once:true});
  b.querySelector(".ab-close").onclick=()=>$("dlg").close();b.querySelector(".ab-guide").onclick=openGuide}
@@ -1116,7 +1116,7 @@ const GUIDE=[
 ["الحفظ والفتح",["اكتب اسم المشروع ثم اضغط «حفظ المشروع».","«فتح مشروع» يفتح ملفات المحاكي وملفات سكراتش بصيغة sb3.","إذا ظهرت علامة ⚠ على لبنة فهي غير مدعومة في المحاكي.","«مشروع جديد» يبدأ من الصفر، فاحفظ عملك قبله."]],
 ["أدوات المساعدة",["<b>شرح الأدوات</b>: شرح قصير عند المرور على أي جزء.","<b>شرح الأدوات التفصيلي</b>: بطاقة فيها الخطوات والأمثلة.","على الجوال: انقر الجزء ليظهر شرحه.","اضغط الزر نفسه مرة ثانية لإيقاف الشرح."]],
 ["على الجوال",["المسرح في الأعلى، ومنطقة البرمجة تحته.","زرا ▶ و ■ بجانب التبويبات يشغلان ويوقفان وأنت تبرمج.","للانتقال في الصفحة اسحب من خارج منطقة اللبنات.","أدر الجوال أفقيًا لمساحة أوسع."]]];
-function openGuide(){$("dlg").close();const b=modal(`<div class="guide"><div class="gd-head"><h2>📖 شرح المحاكي</h2><button class="x" aria-label="إغلاق">✕</button></div>${GUIDE.map(([t,l],i)=>`<section><h3><i>${i+1}</i>${t}</h3><ol>${l.map(x=>`<li>${x}</li>`).join("")}</ol></section>`).join("")}<p class="trial">كائنات وخلفيات سكراتش من إعداد فريق سكراتش برخصة CC BY-SA 2.0. قط سكراتش وبعض شخصياته علامات تجارية لهم، وهذا المحاكي ليس من إنتاجهم.</p><button class="go back">رجوع</button></div>`);
+function openGuide(){$("dlg").close();const b=modal(`<div class="guide"><div class="gd-head"><h2>📖 شرح المحاكي</h2><button class="x" aria-label="إغلاق">✕</button></div>${GUIDE.map(([t,l],i)=>`<section><h3><i>${i+1}</i>${t}</h3><ol>${l.map(x=>`<li>${x}</li>`).join("")}</ol></section>`).join("")}<p class="trial">كائنات وخلفيات سكراتش من إعداد فريق سكراتش برخصة CC BY-SA 2.0. </p><button class="go back">رجوع</button></div>`);
  $("dlg").classList.add("guideDlg");$("dlg").addEventListener("close",()=>$("dlg").classList.remove("guideDlg"),{once:true});b.scrollTop=$("dlg").scrollTop=0;
  b.querySelector(".x").onclick=()=>$("dlg").close();b.querySelector(".back").onclick=()=>{$("dlg").close();openAbout()}}
 
